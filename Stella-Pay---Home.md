@@ -5,7 +5,7 @@ The screen handle all the logic of the software internally. Apart from screens, 
 ***
 
 ### Table of Content:  
-1. DefaultScreen  
+1. [DefaultScreen](https://github.com/YvoElling/StellaPayUI/wiki/Default-Screen)
 2. WelcomeScreen  
 3. RegisterUIDScreen  
 4. ProductScreen  
