@@ -10,7 +10,9 @@ The screen handle all the logic of the software internally. Apart from screens, 
 3. RegisterUIDScreen  
 4. ProductScreen  
 5. ListItemUX  
-6. DisplayTab  
+6. DisplayTab
+
+Appendix A: Error Message Table  
 
 ***
 Written by Yvo Elling
