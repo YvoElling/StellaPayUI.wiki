@@ -12,7 +12,7 @@ The screen handle all the logic of the software internally. Apart from screens, 
 5. ListItemUX  
 6. DisplayTab
 
-Appendix A: [Error Message Table](https://github.com/YvoElling/StellaPayUI/wiki/Error-Message-Table) 
+Appendix A: [Error Messages Table](https://github.com/YvoElling/StellaPayUI/wiki/Error-Message-Table) 
 
 ***
 Written by Yvo Elling
