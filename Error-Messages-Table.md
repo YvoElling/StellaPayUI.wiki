@@ -1,0 +1,10 @@
+| Errorcode 	| Category 	| Meaning 	|
+|-----------	|----------	|---------	|
+# Error codes and their meaning (18-05-2020)
+|  1            | Development   | The software has been waiting on the NFC Card to be presented, however a timeout has occured during waiting which cause the program to crash. Restart the program and notify a maintainer        	|
+|  2            | Connection    | The user could not be added to the database. This could imply that the device is not connected to the internet or that the API has changed. First check connectivity, else contact maintainer. 
+|  3            | Connection    | The first name and last name of the newly added NFC-card could not be retrieved from the database. This error would imply an internal server error, please report to maintainer.
+|  4         	| Connection    | The mail-addresses could not be fetched from the server. This could mean that the device is not connected to the internet or that the API has changed. First check internet connectivity, else contact maintainer.       	|
+|  6           | Connection | The categories could not be retrieved from the server. This implies that either there are no categories in place in the back-end, that the device is not connected to the internet or that the API call has changed. Reset the device and try again, contact maintainer. 
+|  7         	| Connection    | The products could not be retrieved from the server. This implies that either there are no products currently stored, that the device is not connected to the internet or that API call has changed. Check if the server has product and whether the device has internet. If both are true, then contact the maintainer.     
+|  8         	| Connection    | The purchase could not be concluded. There is probably no connection with the internet or the API call has changed. |
