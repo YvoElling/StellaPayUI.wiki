@@ -1,6 +1,6 @@
+# Error codes and their meaning (18-05-2020)
 | Errorcode 	| Category 	| Meaning 	|
 |-----------	|----------	|---------	|
-# Error codes and their meaning (18-05-2020)
 |  1            | Development   | The software has been waiting on the NFC Card to be presented, however a timeout has occured during waiting which cause the program to crash. Restart the program and notify a maintainer        	|
 |  2            | Connection    | The user could not be added to the database. This could imply that the device is not connected to the internet or that the API has changed. First check connectivity, else contact maintainer. 
 |  3            | Connection    | The first name and last name of the newly added NFC-card could not be retrieved from the database. This error would imply an internal server error, please report to maintainer.
