@@ -38,7 +38,7 @@ fullscreen = True
 [server]  
 hostname = https://hostnameofthebackend
 ```
-The first few options are trivial. You can configure what the size of your screen is and whether StellaPay should run in fullscreen mode or not.
+The first few options are trivial. You can configure what the size of your screen is and whether StellaPay should run in fullscreen mode or not. Note that the recommended resolution to run StellaPay is 1280x720 (on RPI). Faster systems can have higher resolutions.
 
 The server section is used to connect to the backend. This section is optional and if it is not provided, StellaPay will automatically connect to a hardcoded address. When working on StellaPay, use a test server instead of the production server!
 
