@@ -28,7 +28,7 @@ To obtain credentials, please contact the authors.
 ### Configuring hostnames
 When you run SP for the first time, it creates a `stellapay.ini` file. This file can be used to configure StellaPay. Default options are like this:
 
-```
+```ini
 [device]  
 width = 1920  
 height = 1080  
