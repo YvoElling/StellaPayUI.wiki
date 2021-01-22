@@ -7,5 +7,5 @@ The screens handle all the logic of the software internally. Apart from screens,
 This wiki aims to provide you detailed information about how to setup the project and run it on a Raspberry Pi. The project has been designed and tested on a RPI 4 (model B). 
 
 ### Quick links:
- - How to set up the project on a RPI from scratch.
+ - [How to install and set up StellaPay on RPI](https://github.com/YvoElling/StellaPayUI/wiki/Setup-&-Installation)
  - Internal documentation on backend.
